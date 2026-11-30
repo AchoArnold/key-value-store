@@ -7,7 +7,7 @@
         <RootNamespace>KeyValueStore.IntergrationTests</RootNamespace>
     </PropertyGroup>
     <ItemGroup>
-        <PackageReference Include="Bogus" Version="34.0.2" />
+        <PackageReference Include="Bogus" Version="35.6.5" />
         <PackageReference Include="coverlet.collector" Version="6.0.0">
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
